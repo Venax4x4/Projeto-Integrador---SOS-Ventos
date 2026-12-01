@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOS Ventos - apoio à população afetada por tornados.">
+  <title>Início | SOS Ventos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="SOS Ventos - Início">
+        <span class="brand-name">SOS Ventos</span>
+        <svg class="wind-logo" viewBox="0 0 120 75" role="img" aria-label="Símbolo de vento">
+          <path d="M4 23 H76 C91 23 91 4 77 4 C69 4 65 9 65 14" />
+          <path d="M4 38 H101 C116 38 116 19 102 19 C94 19 90 24 90 29" />
+          <path d="M4 53 H72 C87 53 87 72 73 72 C65 72 61 67 61 62" />
+        </svg>
+      </a>
+      <nav class="navigation" aria-label="Navegação principal">
+        <a href="formulario.html">Formulário</a>
+        <a href="guia.html">Guia de Sobrevivência</a>
+        <a href="contatos.html">Contatos de Emergência</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </header>
+    <main>
+
+      <section class="page active" id="inicio">
+        <div class="emergency-actions">
+          <button class="status-button safe" id="safeButton">Estou seguro</button>
+          <button class="status-button help" id="helpButton">Preciso de ajuda</button>
+          <p class="status-feedback" id="statusFeedback" aria-live="polite"></p>
+        </div>
+        <article class="intro-card">
+          <h1>O que é a SOS Ventos?</h1>
+          <p>A SOS Ventos é uma organização feita para auxiliar vítimas afetadas pelos recorrentes tornados no estado do Rio Grande do Sul. Fundada em 2026, a SOS Ventos contém um sistema para que você e sua família possam ter ajuda o mais rápido possível.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

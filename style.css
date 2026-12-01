@@ -1,0 +1,440 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #e7e7bd;
+    --olive: #b0b083;
+    --ink: #050505;
+    --safe: #9df34f;
+    --help: #c9474b;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--olive);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    min-height: 100vh;
+}
+
+.site-shell {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    border: 0;
+    background: var(--olive);
+}
+
+.topbar {
+    min-height: 118px;
+    padding: 8px 12px 6px;
+    background: var(--cream);
+    border-bottom: 4px solid #222;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+
+.brand {
+    color: var(--ink);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 12px;
+    border-radius: 12px;
+    min-width: 0;
+    transition: 0.25s ease;
+}
+
+.brand-name {
+    font-size: clamp(42px, 7vw, 96px);
+    line-height: .95;
+    white-space: nowrap;
+    letter-spacing: -4px;
+    text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.25);
+}
+
+.wind-logo {
+    width: clamp(62px, 12vw, 125px);
+    height: auto;
+    flex-shrink: 0;
+    filter: drop-shadow(1px 2px 1px rgba(0, 0, 0, 0.3));
+}
+
+.brand:hover {
+    background: #d5d5a8;
+    box-shadow: 2px 3px 0 #77774d;
+    transform: translateY(-2px);
+}
+
+    .wind-logo path {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    font: 14px Arial, sans-serif;
+    white-space: nowrap;
+}
+
+.navigation a {
+    color: #050505;
+    text-decoration: none;
+    background: #d5d5a8;
+    border: 2px solid #77774d;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-weight: bold;
+    transition: 0.25s ease;
+    box-shadow: 2px 3px 0 #77774d;
+}
+
+.navigation a:hover {
+    background: #b0b083;
+    border-color: #050505;
+    box-shadow: 3px 5px 0 #77774d;
+    transform: translateY(-2px);
+}
+
+.navigation a:active {
+    transform: translateY(1px);
+    box-shadow: none;
+}
+
+.navigation a.active {
+    background: #b0b083;
+    border-color: #050505;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    font-size: 26px;
+}
+
+.page {
+    min-height: calc(100vh - 118px);
+    padding: 28px 22px 36px;
+    background: var(--olive);
+}
+
+.emergency-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.status-button {
+    width: min(55%, 465px);
+    min-height: 62px;
+    border: 3px solid #000;
+    border-radius: 22px;
+    color: #000;
+    font: clamp(25px, 4.5vw, 48px) Georgia, serif;
+    cursor: pointer;
+    box-shadow: 3px 4px 0 #555;
+    transition: 0.2s ease;
+}
+
+.status-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 4px 7px 0 #555;
+    filter: brightness(1.05);
+}
+
+.status-button:active {
+    transform: translateY(1px);
+    box-shadow: 1px 2px 0 #555;
+}
+
+.safe {
+    background: #8BEA35;
+}
+
+.help {
+    background: #E34249;
+}
+
+.status-feedback {
+    min-height: 20px;
+    margin: -10px 0 0;
+    font: 14px Arial, sans-serif;
+    text-align: center;
+}
+
+.damage-form input[type="text"] {
+    display: block;
+    width: 90%;
+    margin: 6px 0 12px 18px;
+    padding: 9px;
+    border: 2px solid #222;
+    border-radius: 5px;
+    background: #fff;
+    font: 15px Georgia, serif;
+}
+
+.damage-form input[type="text"]:focus {
+    outline: 2px solid #77774d;
+    border-color: #77774d;
+}
+
+.intro-card,
+.content-card {
+    width: min(88%, 760px);
+    margin: 24px auto 0;
+    padding: 26px 36px;
+    background: var(--cream);
+    border: 3px solid #000;
+    border-radius: 23px;
+}
+
+.intro-card h1 {
+    margin: 0 0 20px;
+    text-align: center;
+    font-size: clamp(34px, 5.6vw, 58px);
+    font-weight: 400;
+}
+
+.intro-card p {
+    max-width: 410px;
+    margin: 0 auto;
+    font-size: clamp(18px, 2.6vw, 27px);
+    line-height: 1.35;
+}
+
+.page-title {
+    margin: 0 0 20px;
+    text-align: center;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 400;
+}
+
+.content-card {
+    margin-top: 0;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.damage-form {
+    width: min(70%, 650px);
+}
+
+.damage-form fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.damage-form legend,
+.other-info {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.damage-form label:not(.other-info) {
+    display: block;
+    margin-left: 18px;
+    font-size: 17px;
+}
+
+.damage-form input {
+    accent-color: #77774d;
+}
+
+.other-info {
+    display: block;
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #222;
+    background: #fff;
+    font: 16px Georgia, serif;
+    resize: vertical;
+}
+
+.submit-button,
+.download-button {
+    border: 2px solid #000;
+    background: #666;
+    color: #fff;
+    padding: 10px 30px;
+    font: 19px Georgia, serif;
+    cursor: pointer;
+}
+
+.submit-button {
+    display: block;
+    min-width: 180px;
+    margin: 22px auto 0;
+}
+
+.form-feedback {
+    text-align: center;
+    font: 14px Arial, sans-serif;
+}
+
+.title-with-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.download-button {
+    background: #e7e7bd;
+    color: #050505;
+    padding: 12px 24px;
+    border: 2px solid #050505;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 2px 3px 0 #77774d;
+    transition: 0.2s ease;
+    position: relative;
+    top: -8px;
+}
+.download-button:hover {
+    background: #b0b083;
+    transform: translateY(-2px);
+    box-shadow: 3px 5px 0 #77774d;
+    
+}
+.guide-card h2,
+.contacts-card h2 {
+    margin: 0 0 10px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.guide-card h3 {
+    margin: 10px 0 3px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.guide-card ul,
+.contacts-card ul {
+    margin-top: 4px;
+    padding-left: 25px;
+}
+
+.guide-card li,
+.contacts-card li {
+    margin-bottom: 5px;
+}
+
+.contacts-card {
+    width: min(75%, 700px);
+}
+
+.contacts-card a {
+    color: #111;
+    font-weight: bold;
+}
+
+.small-note {
+    font: 13px Arial, sans-serif;
+    margin-top: 20px;
+}
+
+@media (max-width: 760px) {
+
+    body {
+        padding: 0;
+    }
+
+    .site-shell {
+        min-height: 100vh;
+    }
+
+    .page {
+        min-height: calc(100vh - 88px);
+    }
+
+    .topbar {
+        min-height: 88px;
+        gap: 8px;
+    }
+
+    .brand-name {
+        font-size: clamp(37px, 9vw, 62px);
+        letter-spacing: -2px;
+    }
+
+    .wind-logo {
+        width: 58px;
+        margin-left: 5px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        z-index: 2;
+        top: 95px;
+        right: 18px;
+        padding: 15px;
+        background: var(--cream);
+        border: 2px solid #111;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 2px 3px 0 #77774d;
+    }
+
+    .navigation.open {
+        display: flex;
+    }
+
+    .page {
+        padding: 25px 10px;
+    }
+
+    .status-button {
+        width: 82%;
+    }
+
+    .intro-card,
+    .content-card,
+    .damage-form,
+    .contacts-card {
+        width: 94%;
+        padding: 20px;
+    }
+
+    .title-with-action {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}   
+
+    .download-button {
+        margin: 0;
+    }
+}
