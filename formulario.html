@@ -19,14 +19,13 @@
         </svg>
       </a>
       <nav class="navigation" aria-label="Navegação principal">
-        <a href="formulario.html">Formulário</a>
+        <a href="formulario.html" class="active">Formulário</a>
         <a href="guia.html">Guia de Sobrevivência</a>
         <a href="contatos.html">Contatos de Emergência</a>
       </nav>
       <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
     </header>
     <main>
-
       <section class="page active" id="formulario">
         <h1 class="page-title">Formulário de danos</h1>
         <form class="content-card damage-form" id="damageForm">
@@ -48,25 +47,27 @@
           </fieldset>
           <hr>
           <fieldset>
-              <legend>3. Onde aconteceu?</legend>
+            <legend>3. Onde aconteceu?</legend>
 
-              <label for="cidade">Cidade:</label>
-              <input type="text" id="cidade" name="cidade"
-                    placeholder="Digite sua cidade" required>
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" name="cidade" list="cidades-list"
+                  placeholder="Selecione ou digite sua cidade" autocomplete="off" required>
+            <datalist id="cidades-list"></datalist>
 
-              <label for="bairro">Bairro:</label>
-              <input type="text" id="bairro" name="bairro"
-                    placeholder="Digite seu bairro" required>
+            <label for="bairro">Bairro:</label>
+            <input type="text" id="bairro" name="bairro" list="bairros-list"
+                  placeholder="Selecione ou digite seu bairro" autocomplete="off" required>
+            <datalist id="bairros-list"></datalist>
 
-              <label for="endereco">Rua e número:</label>
-              <input type="text" id="endereco" name="endereco"
-                    placeholder="Digite seu endereço">
+            <label for="endereco">Rua e número:</label>
+            <input type="text" id="endereco" name="endereco" list="ruas-list"
+                  placeholder="Selecione a rua ou digite rua e número" autocomplete="off">
+            <datalist id="ruas-list"></datalist>
 
-              <label for="referencia">Ponto de referência:</label>
-              <input type="text" id="referencia" name="referencia"
-                    placeholder="Ex.: próximo à escola">
+            <label for="referencia">Ponto de referência:</label>
+            <input type="text" id="referencia" name="referencia"
+                  placeholder="Ex.: próximo à escola, ginásio ou igreja">
           </fieldset>
-
           <hr>
           <fieldset>
             <legend>4. Você precisa de ajuda:</legend>
