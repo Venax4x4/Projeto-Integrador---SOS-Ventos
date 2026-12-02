@@ -3,99 +3,141 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SOS Ventos - apoio à população afetada por tornados.">
-  <title>Formulário de danos | SOS Ventos</title>
+  <meta name="description" content="SOS Ventos - Formulário simplificado de registro de danos.">
+  <title>Reportar Danos | SOS Ventos</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="site-shell">
-    <header class="topbar">
-      <a class="brand" href="index.html" aria-label="SOS Ventos - Início">
-        <span class="brand-name">SOS Ventos</span>
-        <svg class="wind-logo" viewBox="0 0 120 75" role="img" aria-label="Símbolo de vento">
-          <path d="M4 23 H76 C91 23 91 4 77 4 C69 4 65 9 65 14" />
-          <path d="M4 38 H101 C116 38 116 19 102 19 C94 19 90 24 90 29" />
-          <path d="M4 53 H72 C87 53 87 72 73 72 C65 72 61 67 61 62" />
-        </svg>
-      </a>
-      <nav class="navigation" aria-label="Navegação principal">
-        <a href="formulario.html" class="active">Formulário</a>
-        <a href="guia.html">Guia de Sobrevivência</a>
-        <a href="contatos.html">Contatos de Emergência</a>
-      </nav>
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    </header>
-    <main>
-      <section class="page active" id="formulario">
-        <h1 class="page-title">Formulário de danos</h1>
-        <form class="content-card damage-form" id="damageForm">
-          <fieldset>
-            <legend>1. Qual tipo de propriedade foi atingida?</legend>
-            <label><input type="radio" name="property" value="Casa" required> Casa</label>
-            <label><input type="radio" name="property" value="Apartamento"> Apartamento</label>
-            <label><input type="radio" name="property" value="Comércio"> Comércio</label>
-            <label><input type="radio" name="property" value="Propriedade rural"> Propriedade rural</label>
-            <label><input type="radio" name="property" value="Outro"> Outro</label>
-          </fieldset>
-          <hr>
-          <fieldset>
-            <legend>2. Como você classificaria a gravidade dos danos?</legend>
-            <label><input type="radio" name="severity" value="Leve" required> Leve</label>
-            <label><input type="radio" name="severity" value="Moderada"> Moderada</label>
-            <label><input type="radio" name="severity" value="Grave"> Grave</label>
-            <label><input type="radio" name="severity" value="Destruição total"> Destruição total</label>
-          </fieldset>
-          <hr>
-          <fieldset>
-            <legend>3. Onde aconteceu?</legend>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SOS Ventos - Início">
+      <svg class="wind-logo" viewBox="0 0 120 75" role="img" aria-label="Símbolo de vento">
+        <path d="M4 23 H76 C91 23 91 4 77 4 C69 4 65 9 65 14" />
+        <path d="M4 38 H101 C116 38 116 19 102 19 C94 19 90 24 90 29" />
+        <path d="M4 53 H72 C87 53 87 72 73 72 C65 72 61 67 61 62" />
+      </svg>
+      <span class="brand-name">SOS Ventos</span>
+    </a>
+    <nav class="navigation" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="formulario.html" class="active">Reportar Danos</a>
+      <a href="guia.html">Guia Offline</a>
+      <a href="contatos.html">Contatos</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </header>
 
-            <label for="cidade">Cidade:</label>
-            <input type="text" id="cidade" name="cidade" list="cidades-list"
-                  placeholder="Selecione ou digite sua cidade" autocomplete="off" required>
-            <datalist id="cidades-list"></datalist>
-
-            <label for="bairro">Bairro:</label>
-            <input type="text" id="bairro" name="bairro" list="bairros-list"
-                  placeholder="Selecione ou digite seu bairro" autocomplete="off" required>
-            <datalist id="bairros-list"></datalist>
-
-            <label for="endereco">Rua e número:</label>
-            <input type="text" id="endereco" name="endereco" list="ruas-list"
-                  placeholder="Selecione a rua ou digite rua e número" autocomplete="off">
-            <datalist id="ruas-list"></datalist>
-
-            <label for="referencia">Ponto de referência:</label>
-            <input type="text" id="referencia" name="referencia"
-                  placeholder="Ex.: próximo à escola, ginásio ou igreja">
-          </fieldset>
-          <hr>
-          <fieldset>
-            <legend>4. Você precisa de ajuda:</legend>
-            <label><input type="checkbox" name="priority" value="Imediata"> Imediata</label>
-            <label><input type="checkbox" name="priority" value="Prioritária"> Prioritária</label>
-            <label><input type="checkbox" name="priority" value="Prioridade média"> Prioridade média</label>
-            <label><input type="checkbox" name="priority" value="Baixa prioridade"> Baixa prioridade</label>
-          </fieldset>
-          <hr>
-          <fieldset>
-            <legend>5. Necessitam de algum recurso?</legend>
-            <label><input type="checkbox" name="needs" value="Alimentos"> Alimentos</label>
-            <label><input type="checkbox" name="needs" value="Água"> Água</label>
-            <label><input type="checkbox" name="needs" value="Abrigo temporário"> Abrigo temporário</label>
-            <label><input type="checkbox" name="needs" value="Roupas"> Roupas</label>
-            <label><input type="checkbox" name="needs" value="Itens de higiene pessoal"> Itens de higiene pessoal</label>
-            <label><input type="checkbox" name="needs" value="Medicamentos"> Medicamentos</label>
-            <label><input type="checkbox" name="needs" value="Não necessitamos"> Não necessitamos</label>
-          </fieldset>
-          <hr>
-          <label class="other-info" for="details">6. Há alguma informação importante que queira informar?</label>
-          <textarea id="details" rows="3" placeholder="Escreva aqui..."></textarea>
-          <button class="submit-button" type="submit">Enviar</button>
-          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
-        </form>
-      </section>
-    </main>
+  <div class="status-bar">
+    <span class="status-indicator">
+      <span class="status-dot" id="networkDot"></span>
+      <span id="networkStatus">Modo Leve • Pronto para uso</span>
+    </span>
+    <span>Registro de Ocorrência</span>
   </div>
+
+  <main>
+    <h1 class="page-title">Formulário Simplificado de Danos</h1>
+
+    <form class="content-card damage-form" id="damageForm">
+      <fieldset>
+        <legend>1. Qual tipo de propriedade foi atingida?</legend>
+        <div class="option-grid">
+          <label class="option-label"><input type="radio" name="property" value="Casa" required> Casa</label>
+          <label class="option-label"><input type="radio" name="property" value="Apartamento"> Apartamento</label>
+          <label class="option-label"><input type="radio" name="property" value="Comércio"> Comércio</label>
+          <label class="option-label"><input type="radio" name="property" value="Propriedade rural"> Propriedade rural</label>
+          <label class="option-label"><input type="radio" name="property" value="Outro"> Outro</label>
+        </div>
+      </fieldset>
+
+      <hr>
+
+      <fieldset>
+        <legend>2. Como você classificaria a gravidade dos danos?</legend>
+        <div class="option-grid">
+          <label class="option-label"><input type="radio" name="severity" value="Leve" required> Leve (telhas soltas / galhos)</label>
+          <label class="option-label"><input type="radio" name="severity" value="Moderada"> Moderada (destelhamento parcial)</label>
+          <label class="option-label"><input type="radio" name="severity" value="Grave"> Grave (estrutura comprometida)</label>
+          <label class="option-label"><input type="radio" name="severity" value="Destruição total"> Destruição total</label>
+        </div>
+      </fieldset>
+
+      <hr>
+
+      <fieldset>
+        <legend>3. Onde aconteceu?</legend>
+
+        <div class="field-group">
+          <label for="cidade">Cidade:</label>
+          <input type="text" id="cidade" name="cidade" list="cidades-list"
+                 placeholder="Selecione ou digite sua cidade" autocomplete="off" required>
+          <datalist id="cidades-list"></datalist>
+        </div>
+
+        <div class="field-group">
+          <label for="bairro">Bairro:</label>
+          <input type="text" id="bairro" name="bairro" list="bairros-list"
+                 placeholder="Selecione ou digite seu bairro" autocomplete="off" required>
+          <datalist id="bairros-list"></datalist>
+        </div>
+
+        <div class="field-group">
+          <label for="endereco">Rua e número:</label>
+          <input type="text" id="endereco" name="endereco" list="ruas-list"
+                 placeholder="Selecione a rua do bairro ou digite rua e número" autocomplete="off">
+          <datalist id="ruas-list"></datalist>
+        </div>
+
+        <div class="field-group">
+          <label for="referencia">Ponto de referência:</label>
+          <input type="text" id="referencia" name="referencia"
+                 placeholder="Ex.: próximo à escola, ginásio ou igreja">
+        </div>
+      </fieldset>
+
+      <hr>
+
+      <fieldset>
+        <legend>4. Nível de urgência da ajuda:</legend>
+        <div class="option-grid">
+          <label class="option-label"><input type="radio" name="priority" value="Imediata" required> Imediata (risco de vida)</label>
+          <label class="option-label"><input type="radio" name="priority" value="Prioritária"> Prioritária (família desabrigada)</label>
+          <label class="option-label"><input type="radio" name="priority" value="Prioridade média"> Prioridade média</label>
+          <label class="option-label"><input type="radio" name="priority" value="Baixa prioridade"> Baixa prioridade (apenas registro)</label>
+        </div>
+      </fieldset>
+
+      <hr>
+
+      <fieldset>
+        <legend>5. Necessitam de algum recurso essencial?</legend>
+        <div class="option-grid">
+          <label class="option-label"><input type="checkbox" name="needs" value="Alimentos"> Alimentos</label>
+          <label class="option-label"><input type="checkbox" name="needs" value="Água"> Água potável</label>
+          <label class="option-label"><input type="checkbox" name="needs" value="Abrigo temporário"> Abrigo temporário</label>
+          <label class="option-label"><input type="checkbox" name="needs" value="Lonas / Telhas"> Lonas / Telhas</label>
+          <label class="option-label"><input type="checkbox" name="needs" value="Roupas"> Roupas / Cobertores</label>
+          <label class="option-label"><input type="checkbox" name="needs" value="Itens de higiene"> Itens de higiene</label>
+          <label class="option-label"><input type="checkbox" name="needs" value="Medicamentos"> Medicamentos</label>
+          <label class="option-label"><input type="checkbox" name="needs" value="Não necessitamos"> Não necessitamos</label>
+        </div>
+      </fieldset>
+
+      <hr>
+
+      <div class="field-group">
+        <label for="details">6. Informações adicionais (idosos, crianças, cabos caídos, vias bloqueadas):</label>
+        <textarea id="details" rows="3" placeholder="Descreva brevemente a situação no local..."></textarea>
+      </div>
+
+      <button class="submit-button" type="submit">Enviar Registro de Danos</button>
+      <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer>
+    SOS Ventos • Sistema de Apoio Comunitário e Resposta Rápida (RS)
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>

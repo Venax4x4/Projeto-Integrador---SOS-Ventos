@@ -3,45 +3,85 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SOS Ventos - apoio à população afetada por tornados.">
-  <title>Contatos de emergência | SOS Ventos</title>
+  <meta name="description" content="SOS Ventos - Telefones de emergência e resgate no Rio Grande do Sul.">
+  <title>Contatos de Emergência | SOS Ventos</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="site-shell">
-    <header class="topbar">
-      <a class="brand" href="index.html" aria-label="SOS Ventos - Início">
-        <span class="brand-name">SOS Ventos</span>
-        <svg class="wind-logo" viewBox="0 0 120 75" role="img" aria-label="Símbolo de vento">
-          <path d="M4 23 H76 C91 23 91 4 77 4 C69 4 65 9 65 14" />
-          <path d="M4 38 H101 C116 38 116 19 102 19 C94 19 90 24 90 29" />
-          <path d="M4 53 H72 C87 53 87 72 73 72 C65 72 61 67 61 62" />
-        </svg>
-      </a>
-      <nav class="navigation" aria-label="Navegação principal">
-        <a href="formulario.html">Formulário</a>
-        <a href="guia.html">Guia de Sobrevivência</a>
-        <a href="contatos.html">Contatos de Emergência</a>
-      </nav>
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    </header>
-    <main>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SOS Ventos - Início">
+      <svg class="wind-logo" viewBox="0 0 120 75" role="img" aria-label="Símbolo de vento">
+        <path d="M4 23 H76 C91 23 91 4 77 4 C69 4 65 9 65 14" />
+        <path d="M4 38 H101 C116 38 116 19 102 19 C94 19 90 24 90 29" />
+        <path d="M4 53 H72 C87 53 87 72 73 72 C65 72 61 67 61 62" />
+      </svg>
+      <span class="brand-name">SOS Ventos</span>
+    </a>
+    <nav class="navigation" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="formulario.html">Reportar Danos</a>
+      <a href="guia.html">Guia Offline</a>
+      <a href="contatos.html" class="active">Contatos</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </header>
 
-      <section class="page active" id="contatos">
-        <h1 class="page-title">Contatos de emergência</h1>
-        <article class="content-card contacts-card">
-          <h2>Contatos de emergência</h2>
-          <ul>
-            <li><strong>Defesa Civil:</strong> atendimento e resgate em desastres naturais — <a href="tel:199">199</a></li>
-            <li><strong>Corpo de Bombeiros:</strong> emergências, desabamentos e curto-circuitos — <a href="tel:193">193</a></li>
-            <li><strong>SAMU:</strong> atendimento médico de urgência — <a href="tel:192">192</a></li>
-            <li><strong>Polícia Militar:</strong> segurança pública e ocorrências urgentes — <a href="tel:190">190</a></li>
-          </ul>
-          <p class="small-note">Em uma emergência real, procure os serviços oficiais. Este protótipo é demonstrativo.</p>
-        </article>
-      </section>
-    </main>
+  <div class="status-bar">
+    <span class="status-indicator">
+      <span class="status-dot" id="networkDot"></span>
+      <span id="networkStatus">Modo Leve • Discagem Rápida</span>
+    </span>
+    <span>Atendimento Oficial</span>
   </div>
+
+  <main>
+    <h1 class="page-title">Contatos de Emergência</h1>
+
+    <article class="content-card">
+      <div class="contacts-grid">
+        <div class="contact-item">
+          <div>
+            <h3>Defesa Civil</h3>
+            <p>Atendimento, abrigos e resgate em desastres naturais e vendavais.</p>
+          </div>
+          <a href="tel:199" class="call-btn">Ligar 199</a>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <h3>Corpo de Bombeiros</h3>
+            <p>Desabamentos, queda de árvores, resgates e riscos elétricos.</p>
+          </div>
+          <a href="tel:193" class="call-btn">Ligar 193</a>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <h3>SAMU</h3>
+            <p>Atendimento médico de urgência e remoção de feridos.</p>
+          </div>
+          <a href="tel:192" class="call-btn">Ligar 192</a>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <h3>Brigada Militar</h3>
+            <p>Segurança pública, isolamento de áreas de risco e apoio geral.</p>
+          </div>
+          <a href="tel:190" class="call-btn">Ligar 190</a>
+        </div>
+      </div>
+
+      <p class="small-note">
+        Toque nos botões acima para iniciar a chamada diretamente pelo discador do seu aparelho.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    SOS Ventos • Sistema de Apoio Comunitário e Resposta Rápida (RS)
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>

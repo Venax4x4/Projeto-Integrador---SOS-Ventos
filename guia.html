@@ -3,58 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SOS Ventos - apoio à população afetada por tornados.">
-  <title>Guia de sobrevivência | SOS Ventos</title>
+  <meta name="description" content="SOS Ventos - Guia de sobrevivência e segurança pós-tornado.">
+  <title>Guia Offline | SOS Ventos</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="site-shell">
-    <header class="topbar">
-      <a class="brand" href="index.html" aria-label="SOS Ventos - Início">
-        <span class="brand-name">SOS Ventos</span>
-        <svg class="wind-logo" viewBox="0 0 120 75" role="img" aria-label="Símbolo de vento">
-          <path d="M4 23 H76 C91 23 91 4 77 4 C69 4 65 9 65 14" />
-          <path d="M4 38 H101 C116 38 116 19 102 19 C94 19 90 24 90 29" />
-          <path d="M4 53 H72 C87 53 87 72 73 72 C65 72 61 67 61 62" />
-        </svg>
-      </a>
-      <nav class="navigation" aria-label="Navegação principal">
-        <a href="formulario.html">Formulário</a>
-        <a href="guia.html">Guia de Sobrevivência</a>
-        <a href="contatos.html">Contatos de Emergência</a>
-      </nav>
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    </header>
-    <main>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SOS Ventos - Início">
+      <svg class="wind-logo" viewBox="0 0 120 75" role="img" aria-label="Símbolo de vento">
+        <path d="M4 23 H76 C91 23 91 4 77 4 C69 4 65 9 65 14" />
+        <path d="M4 38 H101 C116 38 116 19 102 19 C94 19 90 24 90 29" />
+        <path d="M4 53 H72 C87 53 87 72 73 72 C65 72 61 67 61 62" />
+      </svg>
+      <span class="brand-name">SOS Ventos</span>
+    </a>
+    <nav class="navigation" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="formulario.html">Reportar Danos</a>
+      <a href="guia.html" class="active">Guia Offline</a>
+      <a href="contatos.html">Contatos</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </header>
 
-      <section class="page active" id="guia">
-        <div class="title-with-action">
-            <h1 class="page-title">Guia de sobrevivência</h1>
-            <button class="download-button" id="downloadGuide">↓ Baixar arquivo</button>
-        </div>
-        <article class="content-card guide-card">
-          <h2>Guia de sobrevivência</h2>
-          <h3>Antes da Tempestade / Tornado:</h3>
-          <ul>
-            <li>Procure um local seguro, preferencialmente um porão, cômodo interno sem janelas ou o ponto mais baixo da casa.</li>
-            <li>Afaste-se de janelas, portas de vidro e paredes externas.</li>
-            <li>Tenha em mãos um kit de emergência com lanterna, rádio a pilha, água potável e primeiros socorros.</li>
-          </ul>
-          <h3>Durante a Ocorrência:</h3>
-          <ul>
-            <li>Proteja a cabeça e o pescoço com os braços ou utilize almofadas e colchões para abrigar-se contra escombros.</li>
-            <li>Se estiver na rua ou no carro, busque abrigo seguro sob orientação das autoridades.</li>
-          </ul>
-          <h3>Após a Tempestade (Cuidados Pós-Tornado):</h3>
-          <ul>
-            <li>Cuidado com fios elétricos caídos ou desencapados e tubulações de gás danificadas.</li>
-            <li>Evite entrar em construções severamente danificadas até que equipes de resgate ou a Defesa Civil vistoriem o local.</li>
-            <li>Utilize o aplicativo para reportar danos ou confirmar que está seguro, economizando dados móveis.</li>
-          </ul>
-        </article>
-      </section>
-    </main>
+  <div class="status-bar">
+    <span class="status-indicator">
+      <span class="status-dot" id="networkDot"></span>
+      <span id="networkStatus">Modo Leve • Disponível Offline</span>
+    </span>
+    <span>Protocolo de Segurança</span>
   </div>
+
+  <main>
+    <div class="title-with-action">
+      <h1 class="page-title">Guia de Sobrevivência</h1>
+      <button class="download-button" id="downloadGuide" type="button">↓ Baixar Cartilha (.TXT)</button>
+    </div>
+
+    <article class="content-card">
+      <div class="guide-section">
+        <h3>1. Antes da Tempestade / Tornado</h3>
+        <ul>
+          <li>Procure um local seguro: cômodo interno sem janelas, corredor central ou o ponto mais baixo da construção.</li>
+          <li>Afaste-se de janelas, portas de vidro e paredes externas.</li>
+          <li>Mantenha acessível um kit básico com lanterna, água potável, documentos pessoais e medicamentos contínuos.</li>
+        </ul>
+      </div>
+
+      <div class="guide-section alert-border">
+        <h3>2. Durante a Ocorrência</h3>
+        <ul>
+          <li>Proteja a cabeça e o pescoço com os braços ou utilize colchões e almofadas contra estilhaços e escombros.</li>
+          <li>Não permaneça dentro de veículos estacionados perto de árvores ou postes; busque abrigo em edificação sólida.</li>
+        </ul>
+      </div>
+
+      <div class="guide-section safe-border">
+        <h3>3. Após a Tempestade (Cuidados Pós-Tornado)</h3>
+        <ul>
+          <li><strong>Rede elétrica:</strong> nunca toque ou se aproxime de cabos caídos ou poças d'água próximas a postes danificados.</li>
+          <li><strong>Estruturas e gás:</strong> não entre em imóveis com rachaduras graves ou cheiro de gás. Use a lanterna do celular em vez de velas ou fósforos.</li>
+          <li><strong>Abrigos oficiais:</strong> caso sua casa esteja destelhada ou insegura, dirija-se aos ginásios e escolas indicados pela Defesa Civil.</li>
+          <li><strong>Economia de energia:</strong> reduza o brilho da tela do celular e utilize mensagens curtas para preservar a bateria.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    SOS Ventos • Sistema de Apoio Comunitário e Resposta Rápida (RS)
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
